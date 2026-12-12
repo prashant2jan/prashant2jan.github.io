@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prashant Srivastava · Lead Java Engineer, Banking & Payments</title>
+<meta name="description" content="Lead Java Engineer (AVP, Barclays). 17+ years of Java, 9 in banking. Payments gateway modernisation, AI-assisted engineering with Claude Code. Moving to Eindhoven, no sponsorship needed.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Prashant Srivastava · Lead Java Engineer, Banking & Payments">
+<meta property="og:description" content="74 services moved from Java 8 to 21 in 3 months · 8–10× TPS · security findings 498 → 2 · AI agents that ship code through real quality gates.">
+<meta property="og:image" content="https://prashant2jan.github.io/og.png">
+<meta property="og:url" content="https://prashant2jan.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{
+  --bg:#f7f8fa; --surface:#ffffff; --text:#1c2430; --muted:#5b6675; --line:#e3e7ec;
+  --brand:#1d4e79; --brand-soft:#e8f0f8; --accent:#0f8b6f; --accent-soft:#e3f4ef;
+  --shadow:0 1px 2px rgba(16,24,40,.05),0 4px 16px rgba(16,24,40,.06);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0f141a; --surface:#161d26; --text:#e6ebf1; --muted:#9aa6b4; --line:#26303c;
+    --brand:#7fb3e6; --brand-soft:#1b2a3a; --accent:#4cc9a5; --accent-soft:#16302a;
+    --shadow:none;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:56px}
+nav .name{font-weight:700;color:var(--text)}
+nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;font-size:14px}
+nav ul a{color:var(--muted)}
+nav ul a:hover{color:var(--text);text-decoration:none}
+@media (max-width:640px){nav ul{display:none}}
+
+header.hero{padding:72px 0 40px}
+.hero .grid{display:grid;grid-template-columns:1fr auto;gap:40px;align-items:center}
+.eyebrow{display:inline-flex;gap:8px;align-items:center;font-size:13px;font-weight:600;color:var(--accent);background:var(--accent-soft);padding:5px 12px;border-radius:999px}
+.eyebrow .dot{width:7px;height:7px;border-radius:50%;background:var(--accent)}
+h1{font-size:clamp(34px,5vw,50px);line-height:1.1;margin:18px 0 12px;letter-spacing:-.02em}
+.tagline{font-size:20px;color:var(--muted);max-width:640px;margin:0 0 26px}
+.tagline strong{color:var(--text);font-weight:600}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:11px 20px;border-radius:10px;font-weight:600;font-size:15px;border:1px solid var(--line);color:var(--text);background:var(--surface)}
+.btn.primary{background:var(--brand);border-color:var(--brand);color:#fff}
+@media (prefers-color-scheme: dark){.btn.primary{color:#0f141a}}
+.btn:hover{text-decoration:none;filter:brightness(1.05)}
+.avatar{width:168px;height:168px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));display:grid;place-items:center;color:#fff;font-size:56px;font-weight:700;letter-spacing:.02em;box-shadow:var(--shadow);overflow:hidden}
+.avatar img{width:100%;height:100%;object-fit:cover}
+@media (max-width:720px){.hero .grid{grid-template-columns:1fr}.avatar{width:110px;height:110px;font-size:38px;order:-1}}
+
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin:8px 0 0}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px;box-shadow:var(--shadow)}
+.stat b{display:block;font-size:26px;line-height:1.15;color:var(--brand);font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+.stat span{font-size:13.5px;color:var(--muted)}
+
+section{padding:64px 0 8px}
+h2{font-size:28px;margin:0 0 6px;letter-spacing:-.01em}
+.lead{color:var(--muted);margin:0 0 28px;max-width:680px}
+
+.cases{display:grid;gap:20px}
+.case{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:28px;box-shadow:var(--shadow)}
+.case .tag{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--accent)}
+.case h3{font-size:21px;margin:6px 0 14px}
+.case .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.case h4{font-size:13px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);margin:0 0 6px}
+.case p,.case li{font-size:15px;margin:0}
+.case ul{margin:0;padding-left:18px}
+.case li{margin-bottom:4px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:18px}
+.chip{font-size:12.5px;padding:3px 10px;border-radius:999px;background:var(--brand-soft);color:var(--brand)}
+@media (max-width:800px){.case .cols{grid-template-columns:1fr}}
+
+.pipeline{margin:22px 0 4px;overflow-x:auto}
+.pipeline svg{min-width:760px;width:100%;height:auto;display:block}
+.pipeline .box{fill:var(--brand-soft);stroke:var(--brand);stroke-width:1.2}
+.pipeline .gate{fill:var(--accent-soft);stroke:var(--accent);stroke-width:1.2}
+.pipeline text{fill:var(--text);font:600 12.5px -apple-system,Segoe UI,Roboto,sans-serif}
+.pipeline .small{font-weight:400;font-size:11px;fill:var(--muted)}
+.pipeline .arrow{stroke:var(--muted);stroke-width:1.4;fill:none;marker-end:url(#ah)}
+.pipeline #ah path{fill:var(--muted)}
+
+.principles{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.principle{border-left:3px solid var(--accent);padding:4px 0 4px 16px}
+.principle b{display:block;margin-bottom:4px}
+.principle span{color:var(--muted);font-size:15px}
+
+.timeline{position:relative;margin-left:8px;padding-left:28px;border-left:2px solid var(--line)}
+.job{position:relative;margin-bottom:28px}
+.job::before{content:"";position:absolute;left:-36px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--surface);border:3px solid var(--brand)}
+.job .when{font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+.job h3{font-size:17px;margin:2px 0 2px}
+.job .org{color:var(--brand);font-weight:600;font-size:15px}
+.job p{margin:6px 0 0;font-size:15px;color:var(--muted)}
+
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.skillbox{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px}
+.skillbox h3{font-size:15px;margin:0 0 10px}
+.skillbox.learning{border-style:dashed}
+.skillbox.learning h3::after{content:" · learning hands-on";font-weight:400;color:var(--muted);font-size:13px}
+
+.edu{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.edu div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px}
+.edu b{display:block}
+.edu span{color:var(--muted);font-size:14px}
+
+.contact{background:var(--brand);color:#fff;border-radius:20px;padding:40px;margin:64px 0 24px;display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center}
+@media (prefers-color-scheme: dark){.contact{background:var(--brand-soft);color:var(--text)}}
+.contact h2{color:inherit}
+.contact p{margin:6px 0 0;opacity:.9;max-width:560px}
+.contact .links{display:flex;flex-direction:column;gap:10px}
+.contact .links a{color:inherit;font-weight:600;background:rgba(255,255,255,.12);padding:10px 16px;border-radius:10px}
+@media (prefers-color-scheme: dark){.contact .links a{background:var(--surface)}}
+@media (max-width:720px){.contact{grid-template-columns:1fr;padding:28px}}
+footer{color:var(--muted);font-size:13px;padding:8px 0 40px;text-align:center}
+</style>
+</head>
+<body id="top">
+<nav><div class="wrap">
+  <a class="name" href="#top">Prashant Srivastava</a>
+  <ul>
+    <li><a href="#work">Work</a></li>
+    <li><a href="#how">How I work</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+  <div class="grid">
+    <div>
+      <span class="eyebrow"><span class="dot"></span>Moving to Eindhoven · no visa sponsorship needed</span>
+      <h1>Lead Java Engineer<br>for banking &amp; payments platforms</h1>
+      <p class="tagline">17+ years of Java, the last 9 in banking at <strong>Barclays</strong> and <strong>Citi</strong>. I lead teams, modernise large estates, and ship production code every week with AI coding agents, reviewing every change before it merges.</p>
+      <div class="cta">
+        <a class="btn primary" href="#work">See my work</a>
+        <a class="btn" href="CV_Prashant_Srivastava.pdf">Download CV</a>
+        <a class="btn" href="#contact">Get in touch</a>
+      </div>
+    </div>
+    <div class="avatar" aria-hidden="true">PS</div>
+  </div>
+
+  <div class="stats" style="margin-top:44px">
+    <div class="stat"><b>1.5M</b><span>transactions a day on the payments gateway my team ran</span></div>
+    <div class="stat"><b>3 months</b><span>to move 74 services, 8 batch apps and 4 monoliths from Java 8 → 21</span></div>
+    <div class="stat"><b>8–10×</b><span>higher throughput after the upgrade</span></div>
+    <div class="stat"><b>498 → 2</b><span>critical/high security findings</span></div>
+    <div class="stat"><b>38% → 87%</b><span>test coverage on the core monolith</span></div>
+    <div class="stat"><b>7 → 1.5 days</b><span>release time, at best (1.5–2 days)</span></div>
+  </div>
+</div></header>
+
+<main class="wrap">
+
+<section id="work">
+  <h2>Selected work</h2>
+  <p class="lead">Three pieces of work I'm proud of: what the problem was, what I did, and what changed.</p>
+
+  <div class="cases">
+    <article class="case">
+      <div class="tag">Modernisation · Barclaycard Payments</div>
+      <h3>A whole payments-gateway estate, Java 8 → 21 in 3 months</h3>
+      <div class="cols">
+        <div><h4>Problem</h4><p>A merchant payments gateway for major UK retailers and about 100 other merchants, 1.5M transactions a day, running on Java 8 and Spring Boot 2.7 across dozens of services, batch jobs and monoliths.</p></div>
+        <div><h4>What I did</h4><ul>
+          <li>Led my 10+ engineer team through the full upgrade: 74 Spring Boot service and test repos, 8 batch apps and 4 monoliths, including a 67+ module SOAP platform.</li>
+          <li>Introduced tooling in stages: OpenRewrite recipes first, then GitLab Duo, then agentic coding with Claude Code, which I proved out myself and handed over to the team.</li>
+        </ul></div>
+        <div><h4>Result</h4><ul>
+          <li>Java 21 and Spring Boot 3.x/4.x everywhere</li>
+          <li>8–10× higher TPS, lower response times</li>
+          <li>Release time 7 days → 1.5–2 days</li>
+        </ul></div>
+      </div>
+      <div class="chips"><span class="chip">Java 21</span><span class="chip">Spring Boot 3/4</span><span class="chip">SOAP</span><span class="chip">Maven multi-module</span><span class="chip">OpenRewrite</span><span class="chip">Claude Code</span><span class="chip">Jenkins · GitLab CI · Chef · AWS</span></div>
+    </article>
+
+    <article class="case">
+      <div class="tag">AI-assisted engineering · Barclays UK</div>
+      <h3>From Jira story to merge request, with agents held to the same bar as people</h3>
+      <div class="cols">
+        <div><h4>Problem</h4><p>AI coding tools write code quickly. In a bank, that only counts if the code passes the same security, quality and test gates as every human change.</p></div>
+        <div><h4>What I built</h4><ul>
+          <li>A Claude Code skill that runs a chain of agents: requirements, impact assessment, design (HLD, ADR, LLD), code, test plan, merge request.</li>
+          <li>It only finishes when every quality gate passes, then hands over to the deployment pipeline.</li>
+        </ul></div>
+        <div><h4>Result</h4><ul>
+          <li>Used to build the "Show transactions" journey migration, live in Barclays Online Banking and the mobile app</li>
+          <li>Consistently in the top 3 contributors by weekly commits in a group of 80+ developers</li>
+        </ul></div>
+      </div>
+      <div class="pipeline" role="img" aria-label="Pipeline: Jira story, then requirements, impact assessment, design, code, test plan and merge request agents, then quality gates (SAST/SCA, Sonar with mutation testing, coverage, regression and performance), then deployment.">
+        <svg viewBox="0 0 980 150" xmlns="http://www.w3.org/2000/svg">
+          <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z"/></marker></defs>
+          <rect class="box" x="4" y="45" width="92" height="56" rx="10"/><text x="50" y="71" text-anchor="middle">Jira story</text><text class="small" x="50" y="88" text-anchor="middle">input</text>
+          <path class="arrow" d="M98 73 H116"/>
+          <rect class="box" x="118" y="45" width="100" height="56" rx="10"/><text x="168" y="71" text-anchor="middle">Requirements</text><text class="small" x="168" y="88" text-anchor="middle">+ impact</text>
+          <path class="arrow" d="M220 73 H238"/>
+          <rect class="box" x="240" y="45" width="100" height="56" rx="10"/><text x="290" y="71" text-anchor="middle">Design</text><text class="small" x="290" y="88" text-anchor="middle">HLD · ADR · LLD</text>
+          <path class="arrow" d="M342 73 H360"/>
+          <rect class="box" x="362" y="45" width="84" height="56" rx="10"/><text x="404" y="71" text-anchor="middle">Code</text><text class="small" x="404" y="88" text-anchor="middle">agent</text>
+          <path class="arrow" d="M448 73 H466"/>
+          <rect class="box" x="468" y="45" width="92" height="56" rx="10"/><text x="514" y="71" text-anchor="middle">Test plan</text><text class="small" x="514" y="88" text-anchor="middle">agent</text>
+          <path class="arrow" d="M562 73 H580"/>
+          <rect class="box" x="582" y="45" width="100" height="56" rx="10"/><text x="632" y="71" text-anchor="middle">Merge request</text><text class="small" x="632" y="88" text-anchor="middle">human review</text>
+          <path class="arrow" d="M684 73 H702"/>
+          <rect class="gate" x="704" y="8" width="160" height="130" rx="12"/>
+          <text x="784" y="32" text-anchor="middle">Quality gates</text>
+          <text class="small" x="784" y="54" text-anchor="middle">SAST / SCA scans</text>
+          <text class="small" x="784" y="72" text-anchor="middle">Sonar + mutation tests</text>
+          <text class="small" x="784" y="90" text-anchor="middle">coverage gain</text>
+          <text class="small" x="784" y="108" text-anchor="middle">regression + performance</text>
+          <text class="small" x="784" y="126" text-anchor="middle">all must pass</text>
+          <path class="arrow" d="M866 73 H884"/>
+          <rect class="box" x="886" y="45" width="90" height="56" rx="10"/><text x="931" y="71" text-anchor="middle">Deploy</text><text class="small" x="931" y="88" text-anchor="middle">pipeline</text>
+        </svg>
+      </div>
+      <div class="chips"><span class="chip">Claude Code skills</span><span class="chip">Multi-agent pipelines</span><span class="chip">MCP: Jira · Confluence · GitLab · SonarQube</span><span class="chip">Spring Boot on AWS</span><span class="chip">Harness</span></div>
+    </article>
+
+    <article class="case">
+      <div class="tag">Security &amp; quality · Barclaycard Payments</div>
+      <h3>Clearing a 3-year security backlog, 498 → 2 findings</h3>
+      <div class="cols">
+        <div><h4>Problem</h4><p>A PCI-DSS payments platform carrying three years of critical and high findings from Veracode and OWASP scans, and a core monolith with 38% test coverage.</p></div>
+        <div><h4>What I did</h4><ul>
+          <li>Fixed the SAST issues first: replaced MD5, SHA-1 and other weak algorithms, fixed XSS, removed hard-coded credentials.</li>
+          <li>Let the library upgrades resolve the SCA findings.</li>
+          <li>Used TDD and AI-assisted test generation for unit and integration tests.</li>
+        </ul></div>
+        <div><h4>Result</h4><ul>
+          <li>Critical/high findings 498 → 2</li>
+          <li>Coverage 38% → 87% on the core monolith</li>
+          <li>Monitoring standards in AppDynamics that cut incident detection time</li>
+        </ul></div>
+      </div>
+      <div class="chips"><span class="chip">PCI-DSS</span><span class="chip">Veracode · Wiz · Black Duck</span><span class="chip">OWASP</span><span class="chip">SonarQube · JaCoCo</span><span class="chip">TDD</span><span class="chip">AppDynamics</span></div>
+    </article>
+  </div>
+</section>
+
+<section id="how">
+  <h2>How I work</h2>
+  <p class="lead">I've managed teams, and I still write code.</p>
+  <div class="principles">
+    <div class="principle"><b>Hands-on lead</b><span>I write and review code every week and make the architecture calls with the team, not for it.</span></div>
+    <div class="principle"><b>AI with guardrails</b><span>Agents speed us up, but every change still meets the same gates and gets a human review.</span></div>
+    <div class="principle"><b>Measure the change</b><span>TPS, findings, coverage, release time. If we can't measure it, we can't claim it.</span></div>
+    <div class="principle"><b>Grow the team</b><span>I hired and coached the team I led for 4 years, and I hand the tools I prove out over to them.</span></div>
+  </div>
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+  <p class="lead">17+ years in Java, across banking, telecoms and HR tech.</p>
+  <div class="timeline">
+    <div class="job"><div class="when">Aug 2026 – present</div><h3>AVP, Engineering Lead · Online Banking (Statements &amp; Documents)</h3><div class="org">Barclays UK</div><p>Spring Boot services on AWS for Barclays Online Banking and the mobile app; built the agent pipeline from Jira story to merge request.</p></div>
+    <div class="job"><div class="when">Sep 2021 – Aug 2026</div><h3>AVP, Engineering Manager · Payments Gateway</h3><div class="org">Barclaycard Payments</div><p>Built and led a 10+ engineer team on the merchant gateway (1.5M transactions/day); modernised the full estate in 3 months.</p></div>
+    <div class="job"><div class="when">Oct 2017 – Sep 2021</div><h3>Senior Programmer Analyst · Apps Dev Project Lead</h3><div class="org">Citi</div><p>Led a Java microservices team running 15 research distribution apps for 100,000 institutional users; my framework cut new-client onboarding from 6–8 weeks to 1–2.</p></div>
+    <div class="job"><div class="when">Jan 2014 – Oct 2017</div><h3>Associate Lead · Emerging Technologies</h3><div class="org">Vodafone</div><p>Pricing and billing applications handling 50M+ transactions a month; cut failed requests by 34%.</p></div>
+    <div class="job"><div class="when">Jul 2012 – Dec 2013</div><h3>Senior Software Engineer</h3><div class="org">Saba Software</div><p>HR-XML resume-parsing engine with Java and Apache OpenNLP.</p></div>
+    <div class="job"><div class="when">Feb 2009 – Jun 2012</div><h3>Senior Systems Engineer</h3><div class="org">Infosys</div><p>Java/J2EE projects and middleware integrations on Oracle and SQL Server.</p></div>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <p class="lead">What I use in production, and what I'm learning now.</p>
+  <div class="skills">
+    <div class="skillbox"><h3>Backend</h3><div class="chips"><span class="chip">Java 8–21</span><span class="chip">Spring Boot 2–4</span><span class="chip">Spring</span><span class="chip">REST &amp; SOAP</span><span class="chip">Hibernate/JPA</span><span class="chip">OAuth2</span><span class="chip">OpenAPI</span></div></div>
+    <div class="skillbox"><h3>AI-assisted engineering</h3><div class="chips"><span class="chip">Claude Code</span><span class="chip">Custom skills</span><span class="chip">Multi-agent pipelines</span><span class="chip">MCP</span><span class="chip">GitLab Duo</span><span class="chip">GitHub Copilot</span></div></div>
+    <div class="skillbox"><h3>Payments &amp; security</h3><div class="chips"><span class="chip">Card-payments gateway</span><span class="chip">PCI-DSS</span><span class="chip">OWASP</span><span class="chip">Veracode · Wiz</span><span class="chip">SonarQube</span></div></div>
+    <div class="skillbox"><h3>Cloud &amp; delivery</h3><div class="chips"><span class="chip">AWS</span><span class="chip">Jenkins</span><span class="chip">GitLab CI/CD</span><span class="chip">Harness</span><span class="chip">Chef</span><span class="chip">Maven · Gradle</span></div></div>
+    <div class="skillbox"><h3>Architecture &amp; data</h3><div class="chips"><span class="chip">Microservices</span><span class="chip">Monolith &amp; batch modernisation</span><span class="chip">API design</span><span class="chip">JVM/GC tuning</span><span class="chip">Oracle · SQL Server</span><span class="chip">MongoDB</span></div></div>
+    <div class="skillbox learning"><h3>Now</h3><div class="chips"><span class="chip">Docker</span><span class="chip">Kubernetes</span><span class="chip">Kafka</span><span class="chip">System design</span></div></div>
+  </div>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+  <p class="lead">&nbsp;</p>
+  <div class="edu">
+    <div><b>M.S. Computer Science (AI/ML)</b><span>Scaler School of Technology / Woolf University · 2026 – in progress</span></div>
+    <div><b>MBA, IT Project Management</b><span>Welingkar Institute of Management · 2017 – 2019</span></div>
+    <div><b>B.Tech. Computer Science</b><span>Dr. A.P.J. Abdul Kalam Technical University · 2004 – 2008</span></div>
+  </div>
+</section>
+
+<div class="contact" id="contact">
+  <div>
+    <h2>Let's talk</h2>
+    <p>My family lives in Eindhoven and I'm joining them on a dependent residence permit with full right to work, so no sponsorship is needed. I can start about a month after an offer. I'm open to Lead Java, Tech Lead, Architect and Engineering Manager roles in the Netherlands and the UK.</p>
+  </div>
+  <div class="links">
+    <a href="mailto:prashant2jan@gmail.com">✉ prashant2jan@gmail.com</a>
+    <a href="https://www.linkedin.com/in/prashantsrivastava2jan86">in · LinkedIn</a>
+    <a href="CV_Prashant_Srivastava.pdf">↓ Download CV (PDF)</a>
+  </div>
+</div>
+
+</main>
+<footer>© 2026 Prashant Srivastava · Eindhoven, Netherlands</footer>
+</body>
+</html>
